@@ -1,8 +1,4 @@
-# FuelBlend_ShellAI_Prototype
 
-## How to Deploy
-``` bash
-git clone https://github.com/akhil838/FuelBlend_ShellAI_Prototype.git
 ```
 ### Backend
 Replace image_name with custom name you want to give for image<br>
